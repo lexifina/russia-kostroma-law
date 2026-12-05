@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kostroma Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 05:33 UTC, Kostroma Oblast: Official Internet Portal of Legal Information (region44): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 05:48 UTC, Kostroma Oblast: Official Internet Portal of Legal Information (region44): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Kostroma Oblast: Official Internet Portal of Legal Information (region44)](http://publication.pravo.gov.ru/documents/block/region44) | `zakony-<year>/` | daily | 2026-12-04 05:33 UTC | no change | watched |
+| [Kostroma Oblast: Official Internet Portal of Legal Information (region44)](http://publication.pravo.gov.ru/documents/block/region44) | `zakony-<year>/` | daily | 2026-12-05 05:48 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 05:47](checks/2026-12.md#ru-pravo-kostroma-20261205t054716z) | pravo-kostroma | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 05:33](checks/2026-12.md#ru-pravo-kostroma-20261204t053312z) | pravo-kostroma | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:33](checks/2026-12.md#ru-pravo-kostroma-20261203t053341z) | pravo-kostroma | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 05:36](checks/2026-12.md#ru-pravo-kostroma-20261202t053619z) | pravo-kostroma | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
