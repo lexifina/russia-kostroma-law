@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kostroma Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:04 UTC, Kostroma Oblast: Official Internet Portal of Legal Information (region44): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:05 UTC, Kostroma Oblast: Official Internet Portal of Legal Information (region44): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:05](checks/2026-12.md#ru-pravo-kostroma-20261214t150538z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:05](checks/2026-12.md#ru-pravo-kostroma-20261214t140553z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:05](checks/2026-12.md#ru-pravo-kostroma-20261214t130521z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:05](checks/2026-12.md#ru-pravo-kostroma-20261214t120541z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:05](checks/2026-12.md#ru-pravo-kostroma-20261214t110516z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:34](checks/2026-12.md#ru-pravo-kostroma-20261214t103446z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:04](checks/2026-12.md#ru-pravo-kostroma-20261214t090459z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:05](checks/2026-12.md#ru-pravo-kostroma-20261214t080502z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:17](checks/2026-12.md#ru-pravo-kostroma-20261214t051716z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:04](checks/2026-12.md#ru-pravo-kostroma-20261213t150457z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:05](checks/2026-12.md#ru-pravo-kostroma-20261213t140506z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:05](checks/2026-12.md#ru-pravo-kostroma-20261213t130505z) | pravo-kostroma | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
