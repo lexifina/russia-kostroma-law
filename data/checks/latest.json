@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:09:45Z",
+ "generated": "2026-12-20T16:53:16Z",
  "latest": {
   "pravo-kostroma|russia/kostroma/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kostroma-20261219T150509Z",
+   "check_id": "ru-pravo-kostroma-20261220T164920Z",
    "commits": null,
    "corpus": "russia/kostroma/acts",
    "error": "RuntimeError: russia-kostroma-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:05:11Z",
+   "finished": "2026-12-20T16:49:22Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kostroma",
-   "started": "2026-12-19T15:05:09Z",
+   "started": "2026-12-20T16:49:20Z",
    "unexplained": 0,
    "verify": null
   }
